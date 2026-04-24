@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mythopoeic — Worn Mythology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-left">
+    <a href="collections.html">Shop</a>
+    <a href="collections.html">Collections</a>
+    <a href="world.html">Our Story</a>
+    <a href="lookbook.html">Journal</a>
+  </div>
+  <a href="index.html" class="nav-brand">Mythopoeic</a>
+  <div class="nav-right">
+    <a href="#"><svg class="nav-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="7" cy="7" r="5"/><path d="M11 11l3 3"/></svg>Search</a>
+    <a href="#"><svg class="nav-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="5" r="3"/><path d="M2 14c0-3 3-5 6-5s6 2 6 5"/></svg>Account</a>
+    <a href="#"><svg class="nav-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 5h10l-1 8H4L3 5z"/><path d="M6 5V3.5a2 2 0 0 1 4 0V5"/></svg>Cart<span class="nav-cart-count">(0)</span></a>
+  </div>
+</nav>
+
+<!-- HERO — image of ritual / ancestral figures, title upper-left, collection strip pinned to bottom -->
+<section class="hero" id="hero" data-layout="lower-left">
+  <div class="hero-media" style="background:url('raw/ancestors.png') center/cover no-repeat">
+    <img src="raw/ancestors.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+    <video autoplay muted loop playsinline poster="raw/ancestors.png" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <source src="assets/video/editorial.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="hero-inner">
+    <div class="wrap">
+      <h1 class="display hero-title">
+        <span class="line">Jewellery</span>
+        <span class="line">Born of Myth</span>
+      </h1>
+      <p class="hero-sub" style="font-style:normal;font-family:var(--sans);font-size:14px;line-height:1.7;max-width:38ch;letter-spacing:0.02em">Timeless adornments inspired by ancient stories, crafted for the modern soul.</p>
+      <div class="hero-ctas">
+        <a href="collections.html" class="btn">Explore Collections <span class="btn-arrow"></span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Collections strip -->
+  <div class="hero-collections">
+    <div class="hero-collections-label">— The Collections —</div>
+    <div class="hero-collections-grid">
+      <a class="hero-col-card" href="collections.html?c=oceanus">
+        <img src="raw/necklace_showcase.png" alt="">
+        <div class="bg"></div>
+        <div class="meta">
+          <div class="name">Oceanus</div>
+          <div class="words">Depth · Patience · Mystery</div>
+        </div>
+      </a>
+      <a class="hero-col-card" href="collections.html?c=nomad">
+        <img src="raw/rings_on_model.png" alt="">
+        <div class="bg"></div>
+        <div class="meta">
+          <div class="name">Nomad</div>
+          <div class="words">Wander · Discover · Return</div>
+        </div>
+      </a>
+      <a class="hero-col-card" href="collections.html?c=sacred">
+        <img src="raw/bracelet_model.png" alt="">
+        <div class="bg"></div>
+        <div class="meta">
+          <div class="name">Sacred Earth</div>
+          <div class="words">Grounded · Strong · Eternal</div>
+        </div>
+      </a>
+      <a class="hero-col-card" href="collections.html?c=eternal">
+        <img src="raw/rings_stilllife_logo.png" alt="">
+        <div class="bg"></div>
+        <div class="meta">
+          <div class="name">Eternal Bond</div>
+          <div class="words">Unbreakable · Timeless · True</div>
+        </div>
+      </a>
+    </div>
+    <div class="hero-collections-all"><a href="collections.html">View All Collections →</a></div>
+  </div>
+</section>
+
+<!-- STORY SPLIT -->
+<div class="split">
+  <div class="split-media">
+    <img src="raw/necklace_on_model.png" alt="">
+  </div>
+  <div class="split-body">
+    <div class="eyebrow">— Our Story —</div>
+    <h2 style="font-style:normal">Rooted in Legend.<br>Made to Endure.</h2>
+    <p>Mythopoeic is more than jewellery — it is a celebration of stories that shaped us. Each piece is a symbol of identity, connection, and the timeless power of myth.</p>
+    <a href="world.html" class="btn">Discover Our Story <span class="btn-arrow"></span></a>
+  </div>
+</div>
+
+<!-- PILLARS -->
+<section class="section section--soft">
+  <div class="wrap">
+    <div class="pillars-divider"><span class="eyebrow">Crafted with Intention</span></div>
+    <div class="pillars">
+      <div class="pillar">
+        <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1"><path d="M24 6 L38 16 V34 L24 42 L10 34 V16 Z"/><path d="M24 16 V32 M18 24 H30"/></svg>
+        <h4>Ethically Sourced Materials</h4>
+        <p>Recycled bronze, traceable turquoise, and silver drawn from closed-loop refiners.</p>
+      </div>
+      <div class="pillar">
+        <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1"><circle cx="24" cy="24" r="18"/><path d="M14 24 C 18 18, 30 18, 34 24 C 30 30, 18 30, 14 24 Z"/><circle cx="24" cy="24" r="3" fill="currentColor"/></svg>
+        <h4>Handcrafted Excellence</h4>
+        <p>Every piece wrought, finished, and numbered by hand in our Lisbon atelier.</p>
+      </div>
+      <div class="pillar">
+        <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1"><path d="M10 38 C 16 20, 32 20, 38 38"/><path d="M24 10 L24 22 M18 16 L30 16"/><circle cx="24" cy="8" r="2" fill="currentColor"/></svg>
+        <h4>Inspired by Ancient Cultures</h4>
+        <p>Motifs drawn from Minoan, Celtic, and Saharan iconographies — reinterpreted gently.</p>
+      </div>
+      <div class="pillar">
+        <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1"><path d="M24 6 L24 42 M12 18 L36 18 M14 30 L34 30"/><circle cx="24" cy="24" r="16"/></svg>
+        <h4>Made to be Passed Down</h4>
+        <p>Weighted, solid, and intended for a life longer than yours. Fifty editions, then silence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PIECE -->
+<section class="section">
+  <div class="wrap">
+    <div class="featured">
+      <div class="featured-media"><img src="raw/necklace_bust.png" alt=""></div>
+      <div class="featured-body">
+        <span class="eyebrow">Featured Piece · Edition 07 / 50</span>
+        <h2 style="font-style:normal">Oceanus<br>Pendant</h2>
+        <div class="price">ᚩ 2,480</div>
+        <p>A talisman of clarity and courage, carried by those who navigate their own tides. Cast in solid bronze, set with rough-cut turquoise drawn from a single Anatolian seam.</p>
+        <div class="featured-meta">
+          <div><strong>Bronze / Turquoise</strong>Material</div>
+          <div><strong>48 mm</strong>Pendant</div>
+          <div><strong>Lisbon, 2026</strong>Atelier</div>
+        </div>
+        <div class="hero-ctas">
+          <a href="product.html" class="btn btn--primary">Shop Now <span class="btn-arrow"></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNAL -->
+<section class="section section--soft">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">— From the Journal —</span>
+      </div>
+    </div>
+    <div class="journal">
+      <a class="journal-card" href="#">
+        <div class="img"><img src="raw/mood1.png" alt=""></div>
+        <h3 style="font-style:normal">The Symbols That Connect Us</h3>
+        <div class="read">Read More</div>
+      </a>
+      <a class="journal-card" href="#">
+        <div class="img"><img src="raw/bracelet_stilllife.png" alt=""></div>
+        <h3 style="font-style:normal">The Art of Slow Jewellery</h3>
+        <div class="read">Read More</div>
+      </a>
+      <a class="journal-card" href="#">
+        <div class="img"><img src="raw/horses.png" alt=""></div>
+        <h3 style="font-style:normal">Myth, Culture &amp; Adornment</h3>
+        <div class="read">Read More</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <span class="eyebrow">Keep One Ear to the Earth</span>
+    <h2 style="font-style:normal">Be the first to discover new collections and exclusive offers.</h2>
+    <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('input').value=''; this.querySelector('button').textContent='✦ Enrolled'">
+      <input type="email" placeholder="your@email.com" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="mark" style="font-style:normal">Mythopoeic</div>
+        <p style="font-style:normal;font-family:var(--sans);font-size:13px">Jewellery born of myth.<br>Made to be legendary.</p>
+      </div>
+      <div><h5>Shop</h5><ul><li><a href="collections.html">All Jewellery</a></li><li><a href="#">Necklaces</a></li><li><a href="#">Rings</a></li><li><a href="#">Bracelets</a></li><li><a href="#">Earrings</a></li></ul></div>
+      <div><h5>Collections</h5><ul><li><a href="collections.html?c=oceanus">Oceanus</a></li><li><a href="collections.html?c=nomad">Nomad</a></li><li><a href="collections.html?c=sacred">Sacred Earth</a></li><li><a href="collections.html?c=eternal">Eternal Bond</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="world.html">Our Story</a></li><li><a href="#">Journal</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Contact</a></li></ul></div>
+      <div><h5>Support</h5><ul><li><a href="#">FAQ</a></li><li><a href="#">Shipping &amp; Returns</a></li><li><a href="#">Care Guide</a></li><li><a href="#">Size Guide</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div>© MMXXVI Mythopoeic. All rites reserved.</div>
+      <div><a href="#">Instagram</a><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a></div>
+    </div>
+    <div class="footer-wink">
+      <small>✦ A speculative house. Mythopoeic is a fictive brand — a study in what AI-assisted storytelling, imagery and craft can build in a single breath. Curious what we could build for you? <a href="https://portfolio.mikewhyle.com" target="_blank" rel="noopener">Step into the workshop →</a></small>
+    </div>
+  </div>
+</footer>
+
+<!-- TWEAKS -->
+<div class="tweaks-panel" id="tweaksPanel">
+  <h6>Tweaks <button id="tweaksClose">×</button></h6>
+  <div class="tweaks-row">
+    <label>Palette</label>
+    <div class="tweaks-swatches" id="palSwatches">
+      <button data-pal="deep" class="active">Night</button>
+      <button data-pal="bone">Bone</button>
+      <button data-pal="desert">Desert</button>
+    </div>
+  </div>
+  <div class="tweaks-row">
+    <label>Hero Layout</label>
+    <div class="tweaks-radio" id="heroRadio">
+      <button data-layout="lower-left" class="active">Upper-left · Editorial</button>
+      <button data-layout="centered">Centered · Ceremonial</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const nav = document.getElementById('nav');
+  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 40), { passive: true });
+
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+    "palette": "deep",
+    "heroLayout": "lower-left"
+  }/*EDITMODE-END*/;
+  let state = { ...TWEAK_DEFAULTS };
+  const panel = document.getElementById('tweaksPanel');
+  const hero = document.getElementById('hero');
+
+  function applyState() {
+    document.documentElement.setAttribute('data-palette', state.palette);
+    hero.setAttribute('data-layout', state.heroLayout);
+    document.querySelectorAll('#palSwatches button').forEach(b => b.classList.toggle('active', b.dataset.pal === state.palette));
+    document.querySelectorAll('#heroRadio button').forEach(b => b.classList.toggle('active', b.dataset.layout === state.heroLayout));
+  }
+  function persist(patch) {
+    Object.assign(state, patch); applyState();
+    try { parent.postMessage({ type: '__edit_mode_set_keys', edits: patch }, '*'); } catch(e) {}
+  }
+  addEventListener('message', (ev) => {
+    if (!ev.data) return;
+    if (ev.data.type === '__activate_edit_mode') panel.classList.add('open');
+    if (ev.data.type === '__deactivate_edit_mode') panel.classList.remove('open');
+  });
+  try { parent.postMessage({ type: '__edit_mode_available' }, '*'); } catch(e) {}
+  document.getElementById('tweaksClose').onclick = () => { panel.classList.remove('open'); try { parent.postMessage({ type: '__edit_mode_dismissed' }, '*'); } catch(e) {} };
+  document.querySelectorAll('#palSwatches button').forEach(b => b.onclick = () => persist({ palette: b.dataset.pal }));
+  document.querySelectorAll('#heroRadio button').forEach(b => b.onclick = () => persist({ heroLayout: b.dataset.layout }));
+  applyState();
+</script>
+</body>
+</html>

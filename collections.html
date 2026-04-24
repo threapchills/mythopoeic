@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Collections — Mythopoeic</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav scrolled" id="nav">
+  <div class="nav-left">
+    <a href="collections.html">Shop</a>
+    <a href="collections.html">Collections</a>
+    <a href="world.html">Our Story</a>
+    <a href="lookbook.html">Lookbook</a>
+  </div>
+  <a href="index.html" class="nav-brand">Mytho<span class="dot"></span>poeic</a>
+  <div class="nav-right">
+    <a href="#"><svg class="nav-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="7" cy="7" r="5"/><path d="M11 11l3 3"/></svg>Search</a>
+    <a href="#"><svg class="nav-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="5" r="3"/><path d="M2 14c0-3 3-5 6-5s6 2 6 5"/></svg>Account</a>
+    <a href="#"><svg class="nav-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 5h10l-1 8H4L3 5z"/><path d="M6 5V3.5a2 2 0 0 1 4 0V5"/></svg>Cart<span class="nav-cart-count">(0)</span></a>
+  </div>
+</nav>
+
+<header class="page-header">
+  <span class="eyebrow">IV Worlds · XXVIII Pieces</span>
+  <h1>The Collection</h1>
+  <p>Every piece is a line from a longer story. Drawn from four worlds — of water, wandering, earth and bond — worn as quiet allegory.</p>
+</header>
+
+<main class="wrap" style="padding-top:40px;padding-bottom:140px">
+
+  <div class="filter-bar">
+    <div class="filter-chips" id="chips">
+      <button class="active" data-f="all">All · 12</button>
+      <button data-f="oceanus">Oceanus · 4</button>
+      <button data-f="nomad">Nomad · 3</button>
+      <button data-f="sacred">Sacred Earth · 3</button>
+      <button data-f="eternal">Eternal Bond · 2</button>
+    </div>
+    <div class="filter-meta">
+      <span>Sort · New First ↓</span>
+      <span>View · Grid</span>
+    </div>
+  </div>
+
+  <div class="products" id="productsGrid">
+    <a class="product-card" data-tag="oceanus" href="product.html">
+      <div class="img"><span class="tag">Edition 07 / 50</span><img src="raw/necklace_bust.png" alt=""></div>
+      <div class="col">Oceanus · N°03</div>
+      <h3>Oceanus Pendant</h3>
+      <div class="price">ᚩ 2,480</div>
+    </a>
+    <a class="product-card" data-tag="oceanus" href="product.html">
+      <div class="img"><img src="raw/necklace_details.png" alt=""></div>
+      <div class="col">Oceanus · N°01</div>
+      <h3>Tidebearer Torque</h3>
+      <div class="price">ᚩ 3,120</div>
+    </a>
+    <a class="product-card" data-tag="nomad" href="product.html">
+      <div class="img"><span class="tag">New</span><img src="raw/rings_on_model.png" alt=""></div>
+      <div class="col">Nomad · N°02</div>
+      <h3>Wayfarer Ring Trio</h3>
+      <div class="price">ᚩ 1,860</div>
+    </a>
+    <a class="product-card" data-tag="sacred" href="product.html">
+      <div class="img"><img src="raw/bracelet_model.png" alt=""></div>
+      <div class="col">Sacred Earth · N°05</div>
+      <h3>Ankhwood Cuff</h3>
+      <div class="price">ᚩ 2,940</div>
+    </a>
+    <a class="product-card" data-tag="eternal" href="product.html">
+      <div class="img"><img src="raw/rings_stilllife_logo.png" alt=""></div>
+      <div class="col">Eternal Bond · N°01</div>
+      <h3>Vow Band Pair</h3>
+      <div class="price">ᚩ 4,280</div>
+    </a>
+    <a class="product-card" data-tag="oceanus" href="product.html">
+      <div class="img"><img src="raw/necklace_alone.png" alt=""></div>
+      <div class="col">Oceanus · N°04</div>
+      <h3>Salt Rosary</h3>
+      <div class="price">ᚩ 2,640</div>
+    </a>
+    <a class="product-card" data-tag="nomad" href="product.html">
+      <div class="img"><img src="raw/rings_floating.png" alt=""></div>
+      <div class="col">Nomad · N°01</div>
+      <h3>Caravan Signet</h3>
+      <div class="price">ᚩ 1,420</div>
+    </a>
+    <a class="product-card" data-tag="sacred" href="product.html">
+      <div class="img"><span class="tag">Last 3</span><img src="raw/bracelet_stilllife.png" alt=""></div>
+      <div class="col">Sacred Earth · N°02</div>
+      <h3>Rootline Bangle</h3>
+      <div class="price">ᚩ 2,080</div>
+    </a>
+    <a class="product-card" data-tag="oceanus" href="product.html">
+      <div class="img"><img src="raw/necklace_showcase.png" alt=""></div>
+      <div class="col">Oceanus · N°02</div>
+      <h3>Abyssal Chain</h3>
+      <div class="price">ᚩ 3,480</div>
+    </a>
+    <a class="product-card" data-tag="nomad" href="product.html">
+      <div class="img"><img src="raw/ring_single.png" alt=""></div>
+      <div class="col">Nomad · N°03</div>
+      <h3>Dune Reliquary</h3>
+      <div class="price">ᚩ 2,160</div>
+    </a>
+    <a class="product-card" data-tag="sacred" href="product.html">
+      <div class="img"><img src="raw/rings_showcase.png" alt=""></div>
+      <div class="col">Sacred Earth · N°04</div>
+      <h3>Oakmoss Ring</h3>
+      <div class="price">ᚩ 1,680</div>
+    </a>
+    <a class="product-card" data-tag="eternal" href="product.html">
+      <div class="img"><span class="tag">Made to Order</span><img src="raw/bracelet_showcase.png" alt=""></div>
+      <div class="col">Eternal Bond · N°02</div>
+      <h3>Oathcuff</h3>
+      <div class="price">ᚩ 5,140</div>
+    </a>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="mark">Mythopoeic</div>
+        <p>Jewellery born of myth. Made to be legendary.</p>
+      </div>
+      <div><h5>Shop</h5><ul><li><a href="collections.html">All Jewellery</a></li><li><a href="#">Necklaces</a></li><li><a href="#">Rings</a></li><li><a href="#">Bracelets</a></li></ul></div>
+      <div><h5>Collections</h5><ul><li><a href="#">Oceanus</a></li><li><a href="#">Nomad</a></li><li><a href="#">Sacred Earth</a></li><li><a href="#">Eternal Bond</a></li></ul></div>
+      <div><h5>House</h5><ul><li><a href="world.html">Our Story</a></li><li><a href="lookbook.html">Lookbook</a></li><li><a href="#">Journal</a></li></ul></div>
+      <div><h5>Support</h5><ul><li><a href="#">FAQ</a></li><li><a href="#">Care Guide</a></li><li><a href="#">Contact</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <div>© MMXXVI Mythopoeic. All rites reserved.</div>
+      <div><a href="#">Instagram</a><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+    <div class="footer-wink">
+      <small>✦ A speculative house. Mythopoeic is a fictive brand — a study in what AI-assisted storytelling, imagery and craft can build in a single breath. Curious what we could build for you? <a href="https://portfolio.mikewhyle.com" target="_blank" rel="noopener">Step into the workshop →</a></small>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('#chips button').forEach(b => {
+    b.onclick = () => {
+      document.querySelectorAll('#chips button').forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+      const f = b.dataset.f;
+      document.querySelectorAll('#productsGrid .product-card').forEach(c => {
+        c.style.display = (f === 'all' || c.dataset.tag === f) ? '' : 'none';
+      });
+    };
+  });
+  // Read collection param
+  const p = new URLSearchParams(location.search);
+  const c = p.get('c');
+  if (c) {
+    const btn = document.querySelector(`#chips button[data-f="${c}"]`);
+    if (btn) btn.click();
+  }
+</script>
+</body>
+</html>
